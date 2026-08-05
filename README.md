@@ -36,3 +36,5 @@
 
 * 💼 **LinkedIn:** [in/desmondeverett](https://www.linkedin.com/in/desmondeverett)
 * 📄 **Portfolio Site:** [Google Sites Portfolio](https://sites.google.com/view/desmondeverett/)
+
+* ![Visitor Count](https://profile-counter.glitch.me/desmondeverett/count.svg)
