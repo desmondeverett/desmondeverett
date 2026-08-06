@@ -9,7 +9,7 @@
 
 | Category | Skillset & Technologies |
 | :--- | :--- |
-| **Certifications** | CompTIA CySA+, Security+, Network+, A+ /| Microsoft AZ-900, AI-900 /| LPI: Linux Essentials
+| | **Certifications** | CompTIA CySA+, Security+, Network+, A+ / | Microsoft AZ-900, AI-900 / | LPI: Linux Essentials / | Google Cybersecurit Professional
 | **Systems & Cloud** | Linux (LAMP Stack, Bash Automation), Windows Server Admin, Microsoft Azure |
 | **Networking** | Cisco Routing & Switching, VLANs, STP/HSRP, Edge VPNs, Splunk SIEM |
 | **Development & Scripting** | Python (OOP, Automation), HTML5, CSS3, JavaScript (ES6+), SQL, Git/GitHub |
