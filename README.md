@@ -1,6 +1,6 @@
 # Hi there, I'm Desmond Everett! 👋
 
-**IT Support Engineer & Cybersecurity Instructor | CompTIA CySA+, Sec+, Net+, A+**  
+**IT Support Engineer & Cybersecurity Instructor**  
 *Passionate about Systems Administration, Network Engineering, Cloud Infrastructure, and Full-Stack Web Development.*
 
 ---
