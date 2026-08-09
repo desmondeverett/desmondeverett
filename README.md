@@ -24,7 +24,7 @@
 * Custom-built AI agent featuring semantic vector similarity context matching, self-healing tool execution blocks, sliding-window conversation history buffers (`deque`), and live knowledge base integration.
 
 
-*### 🐾 [Twin Cities Animal Rescue Web Platform](https://github.com/desmondeverett/twin-cities-rescue)
+### 🐾 [Twin Cities Animal Rescue Web Platform](https://github.com/desmondeverett/twin-cities-rescue)
 * **Tech Stack:** HTML5, CSS3, JavaScript (ES6), LocalStorage API
 * Multi-page accessible responsive site featuring an interactive pet favorite tracker, persistent client-side data, and dynamic regex-validated contact forms.
 
