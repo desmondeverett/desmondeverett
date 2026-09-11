@@ -40,7 +40,7 @@
 
 ## 🌐 Connect & Professional Links
 - 💼 **LinkedIn:** [in/desmondeverett](https://linkedin.com/in/desmondeverett)
-- 📄 **Resume:** [View / Download PDF](BaseResume2026v1.pdf)
+- 📄 **Resume:** [View / Download PDF](Desmond Everett Resume2026.pdf)
 - 🌐 **Portfolio Site:** [Google Sites Portfolio](https://sites.google.com/)
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=desmondeverett&color=blue&style=flat)
